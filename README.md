@@ -1,0 +1,2 @@
+# SEGUNDO-NAYU
+fotos
